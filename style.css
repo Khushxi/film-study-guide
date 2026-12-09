@@ -58,8 +58,8 @@ h2 span { font: 600 13px var(--sans); color: var(--accent); letter-spacing: .1em
 .grid3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
 .grid2 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .grid4 > div, .grid3 > div, .grid2 > div { background: var(--bg); border-radius: 10px; padding: 14px; }
-.grid4 b, .grid3 b, .grid2 b { display: block; color: var(--accent); margin-bottom: 4px; }
-.grid4 span, .grid3 span, .grid2 span { font-size: 14.5px; }
+.grid4 > div > b, .grid3 > div > b, .grid2 > div > b { display: block; color: var(--accent); margin-bottom: 4px; }
+.grid4 > div > span, .grid3 > div > span, .grid2 > div > span { font-size: 14.5px; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
 .chips span { background: var(--bg); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; font-size: 14px; }
@@ -79,6 +79,9 @@ body.quiz .a { filter: blur(7px); cursor: pointer; user-select: none; transition
 body.quiz .a.show { filter: none; cursor: auto; user-select: auto; }
 
 .hidden { display: none; }
+
+.badge { display: inline-block; vertical-align: middle; font: 600 10.5px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--tip-ink); background: var(--tip); padding: 3px 8px; border-radius: 999px; margin-left: 4px; }
+#extra .q { border-left: 4px solid var(--tip-ink); }
 
 footer { text-align: center; padding: 50px 0 70px; color: var(--muted); }
 footer p { margin: 4px 0; }
